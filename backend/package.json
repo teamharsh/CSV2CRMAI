@@ -1,12 +1,12 @@
 {
-  "name": "groweasy-csv-importer-backend",
+  "name": "csv2crm-ai-backend",
   "version": "1.0.0",
-  "description": "AI-powered CSV importer backend for GrowEasy CRM",
+  "description": "AI-powered CSV importer backend for CSV2CRM AI",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
-    "start": "node src/index.ts",
+    "start": "node dist/index.js",
     "test": "node --import tsx --test src/**/__tests__/**/*.test.ts"
   },
   "dependencies": {
